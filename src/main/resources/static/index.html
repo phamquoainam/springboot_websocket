@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Customer Support Chat</title>
+    <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+    <div id="username-page">
+        <div class="username-page-container">
+            <h1 class="title">Nhập tên của bạn</h1>
+            <input type="text" id="name" placeholder="Username" autocomplete="off" />
+            <button onclick="connect()">Bắt đầu Chat</button>
+        </div>
+    </div>
+
+    <div id="chat-page" class="hidden">
+        <div class="chat-container">
+            <div class="chat-header"><h2>Support Chat</h2></div>
+            <ul id="messageArea"></ul>
+            <form id="messageForm" name="messageForm">
+                <input type="text" id="message" placeholder="Nhập tin nhắn..." autocomplete="off"/>
+                <button type="submit">Gửi</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.1.4/sockjs.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>
